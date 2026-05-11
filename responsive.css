@@ -1,0 +1,468 @@
+/* ==========================================================================
+   RESPONSIVE DESIGN - Media Queries
+   ========================================================================== */
+
+/* TABLET & LARGE PHONES (768px and below) */
+@media (max-width: 768px) {
+    
+    /* TYPOGRAPHY */
+    h1 {
+        font-size: var(--font-size-3xl);
+    }
+    
+    h2 {
+        font-size: var(--font-size-2xl);
+    }
+    
+    h3 {
+        font-size: var(--font-size-xl);
+    }
+    
+    .section-title {
+        font-size: var(--font-size-2xl);
+    }
+    
+    /* NAVBAR */
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        background: white;
+        border-bottom: 1px solid var(--border-color);
+        padding: var(--spacing-lg);
+        gap: var(--spacing-md);
+    }
+    
+    .nav-links.active {
+        display: flex;
+    }
+    
+    .nav-link {
+        padding: var(--spacing-sm);
+    }
+    
+    .hamburger {
+        display: flex;
+    }
+    
+    .hamburger.active .hamburger-line:nth-child(1) {
+        transform: rotate(45deg) translate(8px, 8px);
+    }
+    
+    .hamburger.active .hamburger-line:nth-child(2) {
+        opacity: 0;
+    }
+    
+    .hamburger.active .hamburger-line:nth-child(3) {
+        transform: rotate(-45deg) translate(7px, -7px);
+    }
+    
+    /* ABOUT SECTION */
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-2xl);
+    }
+    
+    .about-photo {
+        height: 350px;
+    }
+    
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--spacing-md);
+    }
+    
+    /* SERVICES SECTION */
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+    }
+    
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    /* ACADEMY SECTION */
+    .academy-content {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+    }
+    
+    .academy-stats {
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--spacing-md);
+    }
+    
+    /* GURU PEYARCHI SECTION */
+    .guru-peyarchi-content {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+    }
+    
+    .guru-peyarchi-photo {
+        height: 300px;
+    }
+    
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--spacing-md);
+    }
+    
+    .event-testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    /* CONTACT SECTION */
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+    }
+    
+    /* FOOTER */
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--spacing-lg);
+    }
+}
+
+/* SMALL PHONES (480px and below) */
+@media (max-width: 480px) {
+    
+    .container {
+        padding: 0 var(--spacing-md);
+    }
+    
+    /* TYPOGRAPHY */
+    h1 {
+        font-size: var(--font-size-2xl);
+    }
+    
+    h2 {
+        font-size: var(--font-size-xl);
+    }
+    
+    h3 {
+        font-size: var(--font-size-lg);
+    }
+    
+    p {
+        font-size: var(--font-size-sm);
+    }
+    
+    .section-title {
+        font-size: var(--font-size-xl);
+    }
+    
+    .section-header {
+        margin-bottom: var(--spacing-2xl);
+    }
+    
+    /* NAVBAR */
+    .nav-container {
+        height: 60px;
+        padding: 0 var(--spacing-md);
+    }
+    
+    .logo {
+        gap: var(--spacing-xs);
+    }
+    
+    .logo-text {
+        font-size: var(--font-size-base);
+    }
+    
+    .nav-links {
+        top: 60px;
+        padding: var(--spacing-md);
+    }
+    
+    .nav-link {
+        font-size: var(--font-size-sm);
+    }
+    
+    /* BUTTONS */
+    .btn {
+        padding: var(--spacing-sm) var(--spacing-md);
+        font-size: var(--font-size-xs);
+    }
+    
+    .btn-submit {
+        padding: var(--spacing-md);
+    }
+    
+    /* SPACING */
+    section {
+        padding: var(--spacing-xl) 0 !important;
+    }
+    
+    /* ABOUT SECTION */
+    .about-photo {
+        height: 300px;
+    }
+    
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+    }
+    
+    .stat-card {
+        padding: var(--spacing-md);
+    }
+    
+    .stat-number {
+        font-size: var(--font-size-2xl);
+    }
+    
+    .stat-label {
+        font-size: var(--font-size-xs);
+    }
+    
+    /* SERVICES SECTION */
+    .service-card {
+        padding: var(--spacing-lg);
+    }
+    
+    .service-icon {
+        font-size: 2rem;
+    }
+    
+    .service-title {
+        font-size: var(--font-size-lg);
+    }
+    
+    /* ACADEMY SECTION */
+    .academy-stats {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+    }
+    
+    .stat-big {
+        font-size: var(--font-size-2xl);
+    }
+    
+    .status-box {
+        padding: var(--spacing-lg);
+    }
+    
+    .stories-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    /* GURU PEYARCHI SECTION */
+    .guru-peyarchi-photo {
+        height: 250px;
+    }
+    
+    .guru-peyarchi-highlights {
+        padding: var(--spacing-md);
+    }
+    
+    .highlight {
+        gap: var(--spacing-sm);
+        flex-direction: column;
+    }
+    
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-md);
+    }
+    
+    .gallery-item {
+        height: 200px;
+    }
+    
+    .gallery-placeholder {
+        height: 200px;
+        font-size: var(--font-size-sm);
+    }
+    
+    .event-testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .guru-peyarchi-cta {
+        padding: var(--spacing-lg);
+    }
+    
+    /* CONTACT SECTION */
+    .contact-info {
+        gap: var(--spacing-md);
+    }
+    
+    .contact-card {
+        padding: var(--spacing-md);
+    }
+    
+    .contact-form-container {
+        padding: var(--spacing-lg);
+    }
+    
+    .form-group {
+        margin-bottom: var(--spacing-md);
+    }
+    
+    input, select, textarea {
+        padding: var(--spacing-sm);
+        font-size: 16px; /* Prevents zoom on iOS */
+    }
+    
+    /* FOOTER */
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+    }
+    
+    .footer-section h4 {
+        margin-bottom: var(--spacing-md);
+    }
+    
+    .footer-bottom {
+        padding-top: var(--spacing-md);
+    }
+}
+
+/* EXTRA SMALL PHONES (Below 360px) */
+@media (max-width: 360px) {
+    
+    h1 {
+        font-size: 1.5rem;
+    }
+    
+    h2 {
+        font-size: 1.25rem;
+    }
+    
+    .section-title {
+        font-size: 1rem;
+    }
+    
+    .stat-number {
+        font-size: 1.5rem;
+    }
+    
+    .btn {
+        padding: var(--spacing-xs) var(--spacing-md);
+        font-size: var(--font-size-xs);
+    }
+    
+    .stats-grid {
+        gap: var(--spacing-sm);
+    }
+    
+    .stat-card {
+        padding: var(--spacing-md);
+    }
+}
+
+/* LANDSCAPE MODE OPTIMIZATIONS */
+@media (max-height: 600px) and (orientation: landscape) {
+    
+    .hero {
+        min-height: auto;
+        padding: var(--spacing-lg) 0;
+    }
+    
+    .hero-content {
+        gap: var(--spacing-lg);
+    }
+    
+    .hero-image {
+        max-width: 220px;
+    }
+    
+    .hero-photo {
+        height: 220px;
+    }
+    
+    .hero-title {
+        font-size: var(--font-size-2xl);
+    }
+    
+    .hero-subtitle {
+        font-size: var(--font-size-base);
+        margin-bottom: var(--spacing-md);
+    }
+    
+    .hero-ctas {
+        gap: var(--spacing-md);
+    }
+}
+
+/* LARGE SCREENS (1440px and above) */
+@media (min-width: 1440px) {
+    
+    .container {
+        max-width: 1280px;
+    }
+    
+    /* Increase spacing on large screens */
+    .hero-title {
+        font-size: var(--font-size-5xl);
+    }
+    
+    .stats-grid {
+        gap: var(--spacing-2xl);
+    }
+    
+    .services-grid {
+        gap: var(--spacing-2xl);
+    }
+}
+
+/* Print Styles */
+@media print {
+    
+    .navbar,
+    .hamburger,
+    .hero-scroll,
+    .btn {
+        display: none;
+    }
+    
+    body {
+        font-size: 12pt;
+        line-height: 1.5;
+    }
+    
+    a {
+        color: var(--text-dark);
+        text-decoration: none;
+    }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+    
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: more) {
+    
+    .btn-primary {
+        border: 2px solid var(--text-dark);
+    }
+    
+    .service-card,
+    .stat-card {
+        border-width: 2px;
+    }
+}
+
+/* Dark Mode Support (if needed in future) */
+@media (prefers-color-scheme: dark) {
+    
+    /* Can be extended later for full dark mode support */
+    
+}
